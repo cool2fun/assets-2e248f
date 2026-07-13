@@ -1,0 +1,65 @@
+{
+  "version": 2,
+  "game": "mine-draw",
+  "generatedAt": "2026-07-13T06:32:46.174Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Build/d4c411ae94a132055e9903dba2532278.data.unityweb": {
+      "kind": "data",
+      "mime": "application/octet-stream",
+      "size": 20880126,
+      "sha256": "31a9509b7dc9b3a0e61f2560d514b60563e2836b50dad28eb8c278bb200d99f6",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/data-31a9509b7dc9b3a0/part-000.bin",
+          "size": 19922944,
+          "sha256": "ed2c9e72fbac8198e259f080b43767436ad598460bd4d93ed71021730fee67f0"
+        },
+        {
+          "path": "_unity_chunks/data-31a9509b7dc9b3a0/part-001.bin",
+          "size": 957182,
+          "sha256": "7982c9a25878751c5d6b3791524993c42f5eb72b2120c0970f401e119d3915e8"
+        }
+      ]
+    },
+    "Build/2f7a55635d239c31e4b41f3fe65f9d47.wasm.unityweb": {
+      "kind": "wasm",
+      "mime": "application/wasm",
+      "size": 43551807,
+      "sha256": "d77a3a1803d81ec60c973ac6d666f85ffb6418190de04b6000d7366102b88d29",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/wasm-d77a3a1803d81ec6/part-000.bin",
+          "size": 19922944,
+          "sha256": "8293db03f5fc982babde5cfdf9a35dda2c8d773d40c81bc55fb693c0ee74a026"
+        },
+        {
+          "path": "_unity_chunks/wasm-d77a3a1803d81ec6/part-001.bin",
+          "size": 19922944,
+          "sha256": "54f5061985789d67f3f41d011e517e6eb632d7d40111cb2ed3cc23b279f07149"
+        },
+        {
+          "path": "_unity_chunks/wasm-d77a3a1803d81ec6/part-002.bin",
+          "size": 3705919,
+          "sha256": "e08ee7bedcc1000f130209e02a7ad0f69c20b2ab943c8c52af56c44807afc6e3"
+        }
+      ]
+    },
+    "Build/a6adb65a5e6c91e1c2273f7f3bf71270.framework.js.unityweb": {
+      "kind": "framework",
+      "mime": "application/javascript; charset=utf-8",
+      "size": 462344,
+      "sha256": "62aa791d0d6d91c82cf83d87f2bd0f6cfcb56ace46b7d01a31e9b44d6ec6285a",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/framework-62aa791d0d6d91c8/part-000.bin",
+          "size": 462344,
+          "sha256": "62aa791d0d6d91c82cf83d87f2bd0f6cfcb56ace46b7d01a31e9b44d6ec6285a"
+        }
+      ]
+    }
+  }
+}
